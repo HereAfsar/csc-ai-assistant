@@ -7,6 +7,8 @@
 An offline-first AI toolkit for CSC centres, cyber cafes and digital service
 counters in India.
 
+Live demo: https://hereafsar.github.io/csc-ai-assistant/
+
 Every day, counter operators answer the same questions. Which documents for a
 new PAN card. Why did the portal reject this photo. How do I write this RTI so
 it sounds like a person wrote it. CSC AI Assistant turns that repeated work
